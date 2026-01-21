@@ -1,0 +1,17 @@
+# NAME: Apple Intelligence
+# AUTHOR: 自定义（可替换成你的名字/昵称）
+# REPO: 自定义（如你的GitHub仓库链接，无则留空）
+# UPDATED: 2026-01-21 10:00:00
+# HOST: 0
+# HOST-SUFFIX: 9
+# TOTAL: 9
+
+HOST-SUFFIX,apple-relay.apple.com,Apple-Relay
+HOST-SUFFIX,apple-relay.cloudflare.com,Apple-Relay
+HOST-SUFFIX,apple-relay.fastly-edge.com,Apple-Relay
+HOST-SUFFIX,apple-relay.mask.apple-dns.net,Apple-Relay
+HOST-SUFFIX,gspe1-ssl.ls.apple.com,Apple-Relay
+HOST-SUFFIX,apps.mzstatic.com,Apple-Relay
+HOST-SUFFIX,smoot.apple.com,Apple-Relay
+HOST-SUFFIX,cp4.cloudflare.com,Apple-Relay
+HOST-SUFFIX,guzzoni.apple.com,Apple-Relay
